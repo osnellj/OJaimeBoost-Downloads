@@ -3,23 +3,30 @@
   "channel": "stable",
   "version": "1.0.68",
   "latest_version": "1.0.68",
-  "build": "20261021",
-  "published_at": "2026-10-21",
+  "build": "20261025",
+  "published_at": "2026-10-28T16:54:21Z",
+  "published": true,
   "mandatory": false,
   "title": "OJaimeBoost V1.0.68 disponible",
-  "summary": "Interfaz por monitor, respuestas IA por audiencia y sensores firmados verificados.",
-  "release_notes": "La interfaz se adapta al área de trabajo y DPI del monitor activo sin perder el chat. El Modo Cliente explica sin tecnicismos y el Modo IT Pro responde con hallazgo, evidencia y acción. La aplicación valida la firma del sensor con una comprobación reforzada. El EXE verifica URL, SHA-256, Authenticode y el editor OJAIME SOLUTIONS LLC antes de mostrar una actualización. Microsoft Store conserva su flujo administrado.",
+  "summary": "Interfaz por monitor, IA corregida y actualización asistida verificada.",
+  "release_notes": "Mejora la visualización por monitor y DPI, corrige la IA Cliente/IT Pro y refuerza reportes, privacidad y acciones seguras.",
   "download_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.68/OJaimeBoost_Professional_Sensors_Edition_V1_0_68_DISPLAY_SAFE_UPDATE_Setup.exe",
   "update_download_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.68/OJaimeBoost_Professional_Sensors_Edition_V1_0_68_DISPLAY_SAFE_UPDATE_Setup.exe",
   "versioned_asset_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.68/OJaimeBoost_Professional_Sensors_Edition_V1_0_68_DISPLAY_SAFE_UPDATE_Setup.exe",
-  "sha256": "1100CAAFD08F0C1DE9CC37D5578B2B6153469EBD05B7E87B78DD016B08EA20CC",
-  "release_notes_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/tag/v1.0.68",
-  "minimum_windows": "Windows 10 x64",
-  "requires_admin_for": [
-    "Optimización del sistema",
-    "Punto de restauración",
-    "Salud avanzada del disco",
-    "Acciones sobre procesos y servicios"
+  "sha256": "3EBE017C08E0309653CD9A39326D65977D0091CF5EA5BE70229DC984521D3558",
+  "installer_sha256": "3EBE017C08E0309653CD9A39326D65977D0091CF5EA5BE70229DC984521D3558",
+  "min_supported_version": "1.0.67",
+  "highlights_es": [
+    "Interfaz adaptada al monitor y DPI activos.",
+    "IA Cliente/IT Pro y reportes corregidos.",
+    "Actualización asistida con integridad y editor verificados."
   ],
-  "installer_sha256": "1100CAAFD08F0C1DE9CC37D5578B2B6153469EBD05B7E87B78DD016B08EA20CC"
+  "highlights_en": [
+    "Layout adapts to the active monitor and DPI.",
+    "Client/IT Pro AI and reports are corrected.",
+    "Assisted updates verify integrity and publisher."
+  ],
+  "release_notes_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/tag/v1.0.68",
+  "minimum_windows": "Windows 10 x64"
 }
+

@@ -1,31 +1,31 @@
 {
   "product": "OJaimeBoost Professional Sensors Edition",
   "channel": "stable",
-  "version": "1.0.68",
-  "latest_version": "1.0.68",
-  "build": "20261025",
-  "published_at": "2026-10-28T16:54:21Z",
+  "version": "1.0.70",
+  "latest_version": "1.0.70",
+  "build": "20261226",
+  "published_at": "2026-12-27T22:01:32Z",
   "published": true,
   "mandatory": false,
-  "title": "OJaimeBoost V1.0.68 disponible",
-  "summary": "Interfaz por monitor, IA corregida y actualización asistida verificada.",
-  "release_notes": "Mejora la visualización por monitor y DPI, corrige la IA Cliente/IT Pro y refuerza reportes, privacidad y acciones seguras.",
-  "download_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.68/OJaimeBoost_Professional_Sensors_Edition_V1_0_68_DISPLAY_SAFE_UPDATE_Setup.exe",
-  "update_download_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.68/OJaimeBoost_Professional_Sensors_Edition_V1_0_68_DISPLAY_SAFE_UPDATE_Setup.exe",
-  "versioned_asset_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.68/OJaimeBoost_Professional_Sensors_Edition_V1_0_68_DISPLAY_SAFE_UPDATE_Setup.exe",
-  "sha256": "3EBE017C08E0309653CD9A39326D65977D0091CF5EA5BE70229DC984521D3558",
-  "installer_sha256": "3EBE017C08E0309653CD9A39326D65977D0091CF5EA5BE70229DC984521D3558",
+  "title": "OJaimeBoost V1.0.70",
+  "summary": "Diagnóstico Wi-Fi y ajustes de interfaz y navegación.",
+  "release_notes": "Nuevo diagnóstico Wi-Fi en zonas Cliente y Profesional, ajustes entre monitores y conservación de la licencia durante la actualización.",
+  "download_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.70/OJaimeBoost_Professional_Sensors_Edition_V1_0_70_Setup.exe",
+  "update_download_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.70/OJaimeBoost_Professional_Sensors_Edition_V1_0_70_Setup.exe",
+  "versioned_asset_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/download/v1.0.70/OJaimeBoost_Professional_Sensors_Edition_V1_0_70_Setup.exe",
+  "sha256": "94BD93738953D48B60612F1CECF114B309C7700D0E05453A3859814D69EC69F0",
+  "installer_sha256": "94BD93738953D48B60612F1CECF114B309C7700D0E05453A3859814D69EC69F0",
   "min_supported_version": "1.0.67",
+  "minimum_windows": "Windows 10 x64",
   "highlights_es": [
-    "Interfaz adaptada al monitor y DPI activos.",
-    "IA Cliente/IT Pro y reportes corregidos.",
-    "Actualización asistida con integridad y editor verificados."
+    "Diagnóstico Wi-Fi con mediciones y recomendaciones.",
+    "Zonas Cliente y Profesional con reportes y contexto de IA protegido.",
+    "Ajustes de ventana entre monitores y navegación Wi-Fi."
   ],
   "highlights_en": [
-    "Layout adapts to the active monitor and DPI.",
-    "Client/IT Pro AI and reports are corrected.",
-    "Assisted updates verify integrity and publisher."
+    "Wi-Fi diagnostics with readings and recommendations.",
+    "Client and Professional zones with reports and filtered AI context.",
+    "Window adjustment across monitors and Wi-Fi navigation fixes."
   ],
-  "release_notes_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/tag/v1.0.68",
-  "minimum_windows": "Windows 10 x64"
+  "release_notes_url": "https://github.com/osnellj/OJaimeBoost-Downloads/releases/tag/v1.0.70"
 }
